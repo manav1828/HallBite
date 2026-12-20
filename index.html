@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite | Campus Food Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <h1>HallBite</h1>
+            <p>Your campus food companion</p>
+        </div>
+        <nav>
+            <a href="#menu">Today's Menu</a>
+            <a href="#feedback-section">Feedback</a>
+            <a href="#poll-section">Poll</a>
+            <a href="#admin-section">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <div>
+                <p class="small-heading">WELCOME TO YOUR MESS</p>
+                <h2>Good food makes a better day.</h2>
+                <p>Check the menu, rate your meals and share your feedback.</p>
+                <a class="main-link" href="#menu">Explore today's menu</a>
+            </div>
+            <img src="food.jpeg" alt="A meal served on a plate">
+        </section>
+
+        <section id="menu" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="small-heading">WHAT'S COOKING?</p>
+                    <h2>Today's Menu</h2>
+                </div>
+                <p class="muted">Select a meal and share your rating.</p>
+            </div>
+            <div id="meal-container" class="meal-grid"></div>
+        </section>
+
+        <section id="feedback-section" class="section two-column">
+            <div>
+                <p class="small-heading">WE'RE LISTENING</p>
+                <h2>Share your feedback</h2>
+                <p class="muted">Tell us what you liked or what could be better.</p>
+                <form id="feedback-form">
+                    <label for="student-name">Your name (optional)</label>
+                    <input type="text" id="student-name" placeholder="Enter your name">
+
+                    <label for="feedback">Your feedback</label>
+                    <textarea id="feedback" rows="4" placeholder="Write your feedback here..."></textarea>
+
+                    <button type="submit">Submit feedback</button>
+                    <p id="feedback-message" class="form-message"></p>
+                </form>
+            </div>
+            <div class="note-card">
+                <h3>Your voice matters</h3>
+                <p>Feedback helps improve the food and the mess experience for everyone.</p>
+            </div>
+        </section>
+
+        <section id="poll-section" class="section">
+            <p class="small-heading">HAVE A SAY</p>
+            <h2>Food poll</h2>
+            <div class="poll-card">
+                <h3>What would you like to see in the special dinner menu?</h3>
+                <form id="poll-form">
+                    <label class="choice"><input type="radio" name="poll-choice" value="Paneer"> Paneer special</label>
+                    <label class="choice"><input type="radio" name="poll-choice" value="South Indian"> South Indian dinner</label>
+                    <label class="choice"><input type="radio" name="poll-choice" value="Chole Bhature"> Chole Bhature</label>
+                    <button type="submit">Submit vote</button>
+                    <p id="poll-message" class="form-message"></p>
+                </form>
+                <div id="poll-results"></div>
+            </div>
+        </section>
+
+        <section id="admin-section" class="section admin-section">
+            <p class="small-heading">MESS MANAGEMENT</p>
+            <h2>Admin Dashboard</h2>
+            <p class="muted">This simple demo dashboard uses data saved in this browser.</p>
+
+            <div class="admin-grid">
+                <div class="admin-card">
+                    <h3>Manage menu</h3>
+                    <form id="meal-form">
+                        <label for="meal-name">Meal name</label>
+                        <input type="text" id="meal-name" placeholder="e.g. Masala Dosa" required>
+
+                        <label for="meal-category">Meal type</label>
+                        <select id="meal-category">
+                            <option>Breakfast</option>
+                            <option>Lunch</option>
+                            <option>Dinner</option>
+                        </select>
+
+                        <button type="submit">Add meal</button>
+                    </form>
+                    <div id="admin-meal-list"></div>
+                </div>
+
+                <div class="admin-card">
+                    <h3>Student feedback</h3>
+                    <div id="admin-feedback-list"></div>
+                </div>
+
+                <div class="admin-card">
+                    <h3>Meal ratings</h3>
+                    <div id="admin-rating-list"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>HallBite · Made for a better campus food experience</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
